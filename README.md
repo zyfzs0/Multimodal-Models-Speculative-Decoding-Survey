@@ -52,9 +52,9 @@ The taxonomy follows the speculative-decoding workflow. Its branches are **compl
 | Verification and acceptance | Verification optimization | Cost reduction; relaxed acceptance; verify-to-draft feedback |
 | Systems | Framework support | Serving frameworks and adjacent infrastructure for multimodal workloads |
 
-![Taxonomy of multimodal speculative decoding](assets/All_structures.png)
+![Repository overview illustration](assets/All_structures.png)
 
-*The taxonomy image is retained from the repository. See Figures 3–13 in the survey for the full taxonomy and the corresponding architecture/strategy illustrations.*
+*The repository retains this single overview illustration as a visual entry point. For the formal taxonomy and the detailed draft-generation and verification diagrams, see Figures 3–13 in the survey.*
 
 ## 🗂️ How to read the catalog
 
@@ -100,7 +100,7 @@ A paper link is included when a direct URL was present in the earlier README or 
 
 ·    **[IEEE TMC 2026]** EdgeSD: Efficient Speculative Decoding with Vision-Decoding Disaggregation for MLLM Inference in Edge-Cloud Networks [[Paper\]](https://doi.org/10.1109/TMC.2026.3667591)
 
-·    **[ICLR 2026]** Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation
+·    **[ICLR 2026]** Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation [[Paper\]](https://openreview.net/pdf?id=XG8wZ31oUE) [[Code\]](https://github.com/Tinaliu0123/speculative-verdict)
 
 ·    **[ECCV 2026]** HSD: Training-Free Acceleration for Document Parsing Vision-Language Models with Hierarchical Speculative Decoding [[Paper\]](https://arxiv.org/pdf/2602.12957)
 
@@ -114,7 +114,7 @@ A paper link is included when a direct URL was present in the earlier README or 
 
 ·    **[DAC 2026]** KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models [[Paper\]](https://doi.org/10.1145/3770743.3804238)
 
-·    **[ArXiv 2026.03]** HeiSD: Hybrid Speculative Decoding for Embodied Vision-Language-Action Models with Kinematic Awareness [[Paper\]](https://arxiv.org/pdf/2603.17573)
+·    **[ArXiv 2026.03]** HeiSD: Hybrid Speculative Decoding for Embodied Vision-Language-Action Models with Kinematic Awareness [[Paper\]](https://arxiv.org/pdf/2603.17573v2)
 
 ### Video Large Language Models (Video + Text)
 
@@ -128,13 +128,13 @@ A paper link is included when a direct URL was present in the earlier README or 
 
 ·    **[ACL 2026 Long Papers]** FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation [[Paper\]](https://arxiv.org/pdf/2601.01513)
 
-·    **[CVPR 2026]** ParallelVLM: Lossless Video-LLM Acceleration with Visual Alignment Aware Parallel Speculative Decoding
+·    **[CVPR 2026]** ParallelVLM: Lossless Video-LLM Acceleration with Visual Alignment Aware Parallel Speculative Decoding [[Paper\]](https://openaccess.thecvf.com/content/CVPR2026/papers/Kong_ParallelVLM_Lossless_Video-LLM_Acceleration_with_Visual_Alignment_Aware_Parallel_Speculative_CVPR_2026_paper.pdf) [[Code\]](https://github.com/imKQv/ParallelVLM)
 
 ### Speech & Audio
 
 ·    **[Interspeech 2025]** Accelerating Autoregressive Speech Synthesis Inference with Speech Speculative Decoding [[Paper\]](https://doi.org/10.21437/Interspeech.2025-2447)
 
-·    **[ICASSP 2025]** Fast and High-Quality Auto-Regressive Speech Synthesis via Speculative Decoding
+·    **[ICASSP 2025]** Fast and High-Quality Auto-Regressive Speech Synthesis via Speculative Decoding [[Paper\]](https://doi.org/10.1109/ICASSP49660.2025.10888194)
 
 ·    **[DAC 2025]** SpecASR: Accelerating LLM-Based Automatic Speech Recognition via Speculative Decoding [[Paper\]](https://arxiv.org/pdf/2507.18181)
 
@@ -152,7 +152,7 @@ A paper link is included when a direct URL was present in the earlier README or 
 
 ·    **[ICLR Workshop 2025]** LANTERN++: Enhancing Relaxed Speculative Decoding with Static Tree Drafting for Visual Autoregressive Models [[Paper\]](https://arxiv.org/pdf/2502.06352)
 
-·    **[AAAI 2026]** Annealed Relaxation of Speculative Decoding for Faster Autoregressive Image Generation
+·    **[AAAI 2026]** Annealed Relaxation of Speculative Decoding for Faster Autoregressive Image Generation [[Paper\]](https://ojs.aaai.org/index.php/AAAI/article/download/39489/43450) [[Code\]](https://github.com/xingyaoL/COOL-SD)
 
 ·    **[ICCV 2025]** Grouped Speculative Decoding for Autoregressive Image Generation [[Paper\]](https://arxiv.org/pdf/2508.07747)
 
@@ -195,6 +195,7 @@ The symbols ⋆, †, ‡, and § correspond to the qualifications attached to S
 - **VideoSpeculateRAG:** the survey uses this method label for the work cited under the paper title *FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation*.
 
 Some bibliography entries in the supplied manuscript do not provide a direct paper URL, and the earlier README does not contain one for those works. Their list entries therefore show the title and venue without an invented link. The catalog contains 50 methods; ViSkip is listed as an evaluated gate/integration associated with the MMSpec preprint, not as a separately titled paper.
+
 ## 🧰 Frameworks and Systems
 
 Section 5 reviews systems support separately from the 50-method research catalog. The important distinction is between **multimodal model serving**, **text-token speculative decoding conditioned on multimodal inputs**, and **native multimodal speculation** that proposes or verifies non-text states.
@@ -232,7 +233,13 @@ The survey also discusses EAGLE, EAGLE-2, and Medusa as reusable speculative-dec
 
 ## 📝 Citation
 
-The manuscript identifies the publication as *Transactions on Machine Learning Research* (December 2026). The author names were removed from the supplied manuscript and no DOI is shown in the PDF version used for this update. To avoid inventing bibliographic information, this README does not provide a fabricated BibTeX entry. Add the official author list and DOI from the publisher record when they are available to the repository maintainer.
+To cite this work, please use the published article record:
+
+> *Speculative Decoding for Multimodal Models: A Survey*. **Transactions on Machine Learning Research (TMLR)**, December 2026.
+>
+> [Official publication record (OpenReview)](https://openreview.net/forum?id=hK5gHS9JvS)
+
+For the complete author list and citation metadata, please use the official publication record linked above. This README does not reproduce a BibTeX entry because the manuscript copy available for this update does not contain complete bibliographic metadata.
 
 ## 🔧 Scope and Maintenance
 
