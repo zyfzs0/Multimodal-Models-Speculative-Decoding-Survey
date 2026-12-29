@@ -178,7 +178,7 @@ Paper links point to publisher pages, official open-access versions, or preprint
 
 ·    **[ICML 2025]** Accelerated Diffusion Models via Speculative Sampling [[Paper\]](https://arxiv.org/pdf/2501.05370)
 
-·    **[ICML 2025]** Diffusion Models Are Secretly Exchangeable: Parallelizing DDPMs via Auto Speculation [[Paper\]](https://arxiv.org/pdf/2505.03983)
+·    **[ICML 2025]** Diffusion Models are Secretly Exchangeable: Parallelizing DDPMs via Autospeculation [[Paper\]](https://arxiv.org/pdf/2505.03983)
 
 ### Catalog notes and boundary cases
 
