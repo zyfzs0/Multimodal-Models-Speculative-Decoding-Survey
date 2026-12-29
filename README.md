@@ -64,7 +64,7 @@ The paper list follows the six-domain grouping in Table 5. Method architecture, 
 
 “Tuning-free” is used in the deployment sense adopted by the survey; it does not imply that every component was never trained. See the Codec-MTP, SSD, and MuLo-SD notes below for the qualifications explicitly recorded in Table 5.
 
-A paper link is included when a direct URL was present in the earlier README or in the supplied survey bibliography. Where the supplied materials contain citation metadata but no direct URL, the entry is left unlinked rather than assigning an unverified address.
+Paper links point to publisher pages, official open-access versions, or preprints, as available. Code links are included where an official repository can be identified.
 
 ## 📚 Paper List: 50 methods across six domains
 
@@ -194,7 +194,7 @@ The symbols ⋆, †, ‡, and § correspond to the qualifications attached to S
 - **MuLo-SD:** the training requirement applies to its learned latent-space upsampler; the survey also discusses a pretrained pixel-space super-resolution variant that requires no additional training.
 - **VideoSpeculateRAG:** the survey uses this method label for the work cited under the paper title *FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation*.
 
-Some bibliography entries in the supplied manuscript do not provide a direct paper URL, and the earlier README does not contain one for those works. Their list entries therefore show the title and venue without an invented link. The catalog contains 50 methods; ViSkip is listed as an evaluated gate/integration associated with the MMSpec preprint, not as a separately titled paper.
+All 50 catalog entries include a Paper link. ViSkip is listed as an evaluated gate/integration associated with the MMSpec preprint, rather than as a separately titled paper.
 
 ## 🧰 Frameworks and Systems
 
