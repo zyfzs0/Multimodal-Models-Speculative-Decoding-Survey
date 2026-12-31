@@ -237,7 +237,7 @@ To cite this work, please use the published article record:
 
 > *Speculative Decoding for Multimodal Models: A Survey*. **Transactions on Machine Learning Research (TMLR)**, December 2026.
 >
-> [Official publication record (OpenReview)](https://openreview.net/forum?id=hK5gHS9JvS)
+> [Official publication record (OpenReview)](https://openreview.net/forum?id=7hVvEoMyob)
 
 For the complete author list and citation metadata, please use the official publication record linked above. This README does not reproduce a BibTeX entry because the manuscript copy available for this update does not contain complete bibliographic metadata.
 
